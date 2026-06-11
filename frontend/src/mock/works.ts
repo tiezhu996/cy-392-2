@@ -16,5 +16,6 @@ export const mockWorks: CraftWork[] = Array.from({ length: 18 }).map((_, index) 
   author,
   likes: 12 + index * 3,
   collected: index % 5 === 0,
+  progress: (["not_started", "in_progress", "completed"] as const)[index % 3],
   createdAt: new Date(Date.now() - index * 86400000).toISOString()
 }));

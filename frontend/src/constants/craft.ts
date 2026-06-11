@@ -15,3 +15,10 @@ export const DIFFICULTIES = [
   { label: "进阶", value: "intermediate" },
   { label: "高级", value: "advanced" }
 ] as const;
+
+export const PROGRESS_STATUSES = [
+  { label: "全部", value: "all" },
+  { label: "未开始", value: "not_started" },
+  { label: "进行中", value: "in_progress" },
+  { label: "已完成", value: "completed" }
+] as const;
